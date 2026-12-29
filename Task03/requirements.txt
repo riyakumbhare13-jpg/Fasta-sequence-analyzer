@@ -1,1 +1,2 @@
-
+# No external Python packages required.
+# This pipeline uses Python standard-library modules only.
