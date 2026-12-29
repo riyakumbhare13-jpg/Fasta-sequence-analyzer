@@ -1,0 +1,38 @@
+# BLAST Search Parameters – Task 02
+
+## Query sequence
+- Accession: ON394478.1
+- Organism: *Escherichia coli* K-12 MG1655
+- Gene: 16S rRNA (partial)
+- Query length: 893 bp
+
+## Search configuration
+- Program: BLASTN
+- Database: rRNA_typestrains/16S_ribosomal_RNA
+- Word size: 28
+- Expect threshold: 0.05
+- Hit list size: 100
+- Match score: 1
+- Mismatch score: -2
+- Gap costs: 0, 2.5
+- Low-complexity filter: Yes
+- Filter string: L;m;
+- Genetic code: 1
+- Entrez query: None
+
+## Database information
+- Number of sequences: 27,657
+- Number of letters: 40,064,577
+- Posted date: 14 December 2026
+
+## Search statistics
+- Length adjustment: 25
+- Effective query length: 868
+- Effective database length: 39,373,152
+- Effective search space: 34,175,895,936
+- Effective search space used: 34,175,895,936
+
+## Karlin–Altschul statistics
+- Lambda: 1.34946
+- K: 0.625908
+- H: 1.14045

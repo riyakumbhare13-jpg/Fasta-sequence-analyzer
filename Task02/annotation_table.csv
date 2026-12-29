@@ -1,0 +1,11 @@
+Rank,Accession,Organism,Identity_Percent,Alignment_Length,Mismatches,Gap_Openings,Query_Start,Query_End,Subject_Start,Subject_End,E_value,Bit_Score
+1,NR_074902.1,Escherichia fergusonii,98.501,867,10,3,15,881,17,880,0,1541
+2,NR_026331.1,Shigella flexneri,98.495,864,10,3,18,881,1,861,0,1535
+3,NR_104826.1,Shigella sonnei,98.378,863,11,3,19,881,1,860,0,1528
+4,NR_026332.1,Shigella dysenteriae,98.380,864,10,4,18,881,1,860,0,1528
+5,NR_114042.1,Escherichia coli,98.481,856,10,3,26,881,1,853,0,1522
+6,NR_024570.1,Escherichia coli,97.924,867,15,3,15,881,8,871,0,1519
+7,NR_114079.1,Escherichia fergusonii,98.131,856,13,3,26,881,1,853,0,1513
+8,NR_136472.1,Escherichia marmotae,97.809,867,16,3,15,881,10,873,0,1507
+9,NR_027549.1,VERIFY ORGANISM,98.469,849,10,3,33,881,1,846,0,1506
+10,NR_104901.1,VERIFY ORGANISM,98.131,856,13,3,26,881,1,853,0,1502
